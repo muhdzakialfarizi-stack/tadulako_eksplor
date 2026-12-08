@@ -1,0 +1,286 @@
+﻿Kode,"Nama Destinasi",Kabupaten/Kota,Kategori,"Harga Tiket (Rp)","Kuota Harian","Transaksi Lunas","Total Pengunjung","Pendapatan Kotor (Rp)","Komisi Platform 5% (Rp)","Pendapatan Bersih Mitra 95% (Rp)","Asal Wisatawan Terbanyak"
+DTW-G-006,"Gunung Pogogul",Buol,Gunung,50000,100,35,159,7950000,397500,7552500,"Sulawesi Tenggara (16 org)"
+DTW-012,"Pulau Kembongan","Banggai Kepulauan",Bahari,75000,100,37,91,6825000,341250,6483750,"DKI Jakarta (9 org)"
+DTW-005,"Pulau Lambangan Pouno","Banggai Kepulauan",Bahari,75000,100,34,87,6525000,326250,6198750,"Sulawesi Tengah (12 org)"
+DTW-009,"Pulau Lesampuang","Banggai Kepulauan",Bahari,75000,100,33,81,6075000,303750,5771250,"Sulawesi Selatan (17 org)"
+DTW-010,"Pulau Delopo","Banggai Kepulauan",Bahari,75000,100,36,80,6000000,300000,5700000,"Sulawesi Utara (9 org)"
+DTW-029,"Pulau Lesman",Buol,Bahari,75000,100,34,80,6000000,300000,5700000,"Jawa Barat (12 org)"
+DTW-G-003,"Gunung Gawalise","Kota Palu",Gunung,75000,100,34,70,5250000,262500,4987500,"DKI Jakarta (9 org)"
+DTW-G-002,"Gunung Rorekatimbu",Poso,Gunung,75000,100,35,69,5175000,258750,4916250,"Sulawesi Utara (7 org)"
+DTW-004,"Pulau Makaliu (Pulau Tikus)","Banggai Kepulauan",Bahari,50000,100,34,91,4550000,227500,4322500,"Papua Barat (10 org)"
+DTW-007,"Pulau Bandang Besar","Banggai Kepulauan",Bahari,50000,100,35,89,4450000,222500,4227500,"DKI Jakarta (21 org)"
+DTW-G-005,"Gunung Fuyul Sojol",Donggala,Gunung,50000,100,38,76,3800000,190000,3610000,"Jawa Barat (12 org)"
+DTW-G-001,"Gunung Nokilalaki",Sigi,Gunung,50000,100,34,66,3300000,165000,3135000,"Jawa Timur (8 org)"
+DTW-G-007,"Gunung Dako",Tolitoli,Gunung,50000,100,34,65,3250000,162500,3087500,"Sulawesi Utara (5 org)"
+DTW-013,"Pulau Kokungan","Banggai Kepulauan",Bahari,35000,100,34,87,3045000,152250,2892750,"Jawa Timur (18 org)"
+DTW-021,"Sumber Air Panas Buol",Buol,Alam,35000,100,35,84,2940000,147000,2793000,"DKI Jakarta (9 org)"
+DTW-030,"Pulau Boki",Buol,Bahari,35000,100,33,73,2555000,127750,2427250,"Sumatera Utara (11 org)"
+DTW-026,"Pemandian Alam Tirtaria",Buol,Alam,35000,100,33,69,2415000,120750,2294250,"Jawa Timur (16 org)"
+DTW-015,"Desa Wisata Paleleh",Buol,Budaya,30000,100,35,76,2280000,114000,2166000,"Sulawesi Selatan (9 org)"
+DTW-002,"Desa Wisata Manggis","Banggai Kepulauan",Budaya,30000,100,33,75,2250000,112500,2137500,"DKI Jakarta (12 org)"
+DTW-006,"Pulau Tolobundu","Banggai Kepulauan",Bahari,25000,100,37,89,2225000,111250,2113750,"Jawa Barat (10 org)"
+DTW-008,"Pulau Bandang Kecil","Banggai Kepulauan",Bahari,25000,100,34,85,2125000,106250,2018750,"Jawa Barat (12 org)"
+DTW-028,"Pulau Ringgit / Pulau Lamari",Buol,Bahari,25000,100,35,82,2050000,102500,1947500,"Sumatera Utara (9 org)"
+DTW-017,"Taman Wisata Alam Kumaligon",Buol,Alam,25000,100,34,81,2025000,101250,1923750,"Jawa Barat (10 org)"
+DTW-018,"Goa Kolera",Buol,Alam,25000,100,35,80,2000000,100000,1900000,"DKI Jakarta (9 org)"
+DTW-001,"Danau Paisupok (Desa Wisata Luk Panenteng)","Banggai Kepulauan",Danau,25000,100,33,78,1950000,97500,1852500,"Nusa Tenggara Barat (10 org)"
+DTW-024,"Pantai Pelepas Rindu Hulubalang",Buol,Pantai,20000,100,36,89,1780000,89000,1691000,"DKI Jakarta (9 org)"
+DTW-020,"Air Terjun Talokan",Buol,"Air Terjun",25000,100,35,71,1775000,88750,1686250,"Sulawesi Tengah (13 org)"
+DTW-G-004,"Gunung Colo","Tojo Una-Una",Gunung,25000,100,35,71,1775000,88750,1686250,"Lampung (7 org)"
+DTW-016,"Desa Wisata Mandaan Tanjung Dako",Buol,Pantai,20000,100,35,82,1640000,82000,1558000,"DKI Jakarta (11 org)"
+DTW-025,"Pantai Batu Susun",Buol,Pantai,20000,100,33,82,1640000,82000,1558000,"Jawa Barat (15 org)"
+DTW-011,"Pantai Pasir Putih","Banggai Kepulauan",Pantai,20000,100,34,73,1460000,73000,1387000,"DKI Jakarta (14 org)"
+DTW-027,"Rumah Raja Buol",Buol,Budaya,15000,100,35,89,1335000,66750,1268250,"DKI Jakarta (14 org)"
+DTW-019,"Pantai Kamaligon",Buol,Pantai,15000,100,36,87,1305000,65250,1239750,"Kalimantan Barat (9 org)"
+DTW-022,"Air Terjun Pinamula",Buol,"Air Terjun",15000,100,35,78,1170000,58500,1111500,"Bengkulu (11 org)"
+DTW-014,"Desa Wisata Lilito",Buol,Budaya,15000,100,35,76,1140000,57000,1083000,"Sulawesi Tengah (18 org)"
+DTW-003,"Desa Wisata Lopito Bone Pololoba","Banggai Kepulauan",Budaya,10000,100,35,89,890000,44500,845500,"Nusa Tenggara Timur (14 org)"
+DTW-081,"Pulau Ulu","Morowali Utara",Bahari,75000,100,3,11,825000,41250,783750,"Maluku Utara (4 org)"
+DTW-023,"Rumah Adat Buol",Buol,Budaya,10000,100,33,81,810000,40500,769500,"Sulawesi Selatan (14 org)"
+DTW-063,"Menui Kepulauan",Morowali,Bahari,75000,100,2,8,600000,30000,570000,"Sulawesi Tenggara (5 org)"
+DTW-183,"Pulau Taipi","Tojo Una-Una",Bahari,75000,100,2,7,525000,26250,498750,"Sulawesi Barat (4 org)"
+DTW-038,"Desa Wisata Ekowisata Tosale",Donggala,Budaya,30000,100,4,16,480000,24000,456000,"Papua Pegunungan (6 org)"
+DTW-168,"Taman Nasional Kepulauan Togean","Tojo Una-Una",Bahari,35000,100,4,12,420000,21000,399000,"Jawa Barat (6 org)"
+DTW-060,"Pesona Pulau Langala",Morowali,Bahari,25000,100,4,13,325000,16250,308750,"Papua Barat Daya (6 org)"
+DTW-140,"Situs Lempe",Poso,Budaya,30000,100,4,10,300000,15000,285000,"Sulawesi Tengah (3 org)"
+DTW-110,"Goa Latea",Poso,Alam,35000,100,3,7,245000,12250,232750,"Papua Selatan (4 org)"
+DTW-143,"Situs Megalith Tamadue",Poso,Budaya,30000,100,2,8,240000,12000,228000,"Kalimantan Barat (6 org)"
+DTW-276,"Pantai To Bolo Lia (Bololia)",Donggala,Pantai,20000,100,5,11,220000,11000,209000,"Papua Barat (5 org)"
+DTW-034,"Pulau Panjang",Buol,Bahari,35000,100,3,6,210000,10500,199500,"DKI Jakarta (4 org)"
+DTW-223,"Hutan Kota Palu","Kota Palu",Alam,35000,100,2,6,210000,10500,199500,"Maluku (3 org)"
+DTW-031,"Pulau Busak",Buol,Bahari,20000,100,4,10,200000,10000,190000,"Papua (3 org)"
+DTW-160,"Tanjung Matop",Tolitoli,Pantai,25000,100,3,8,200000,10000,190000,"Kalimantan Utara (6 org)"
+DTW-175,"Pulau Pangempa","Tojo Una-Una",Bahari,25000,100,2,8,200000,10000,190000,"Sulawesi Tengah (5 org)"
+DTW-184,"Pulau Una-Una","Tojo Una-Una",Bahari,50000,100,2,4,200000,10000,190000,"Sulawesi Tengah (3 org)"
+DTW-245,"Sungai Lariang",Sigi,Bahari,50000,100,1,4,200000,10000,190000,"Kalimantan Barat (4 org)"
+DTW-099,"Habitat Burung Maleo Parigi Moutong","Parigi Moutong",Alam,15000,100,4,13,195000,9750,185250,"Jawa Timur (5 org)"
+DTW-284,"Pantai Salur Sabang",Donggala,Pantai,15000,100,5,13,195000,9750,185250,"Bengkulu (5 org)"
+DTW-036,"Desa Wisata Towale",Donggala,Budaya,30000,100,2,6,180000,9000,171000,"Sulawesi Tenggara (3 org)"
+DTW-067,"Air Terjun Pofua'a",Morowali,"Air Terjun",20000,100,3,9,180000,9000,171000,"DKI Jakarta (3 org)"
+DTW-141,"Desa Wuasa",Poso,Budaya,20000,100,3,9,180000,9000,171000,"Bali (3 org)"
+DTW-100,"Perkebunan Ebony","Parigi Moutong",Alam,25000,100,3,7,175000,8750,166250,"Sulawesi Utara (3 org)"
+DTW-097,"Pantai Bambalemo","Parigi Moutong",Pantai,15000,100,3,11,165000,8250,156750,"Nusa Tenggara Barat (6 org)"
+DTW-137,"Situs Sepe",Poso,Budaya,15000,100,3,11,165000,8250,156750,"Kalimantan Utara (6 org)"
+DTW-146,"Situs Megalith Betue",Poso,Budaya,20000,100,4,8,160000,8000,152000,"Banten (3 org)"
+DTW-061,"Cagar Alam Morowali",Morowali,Alam,25000,100,2,6,150000,7500,142500,"Nusa Tenggara Barat (4 org)"
+DTW-084,"Budaya Masyarakat Wana","Morowali Utara",Budaya,10000,100,4,15,150000,7500,142500,"Sulawesi Utara (6 org)"
+DTW-186,"Pulau Kadidiri","Tojo Una-Una",Bahari,75000,100,1,2,150000,7500,142500,"Sulawesi Tenggara (2 org)"
+DTW-190,"Air Panas Uwedaka",Banggai,Alam,15000,100,3,10,150000,7500,142500,"Banten (6 org)"
+DTW-193,"Air Terjun Hanga-Hanga",Banggai,"Air Terjun",25000,100,2,6,150000,7500,142500,"Papua Selatan (5 org)"
+DTW-195,"Permandian Dondo",Banggai,Rekreasi,25000,100,2,6,150000,7500,142500,"Kalimantan Selatan (3 org)"
+DTW-203,"Pulau Poat",Banggai,Bahari,75000,100,1,2,150000,7500,142500,"Jawa Barat (2 org)"
+DTW-093,"Situs Rumah Raja Moutong","Parigi Moutong",Budaya,15000,100,5,9,135000,6750,128250,"Banten (3 org)"
+DTW-178,"Pantai Capatana","Tojo Una-Una",Pantai,10000,100,6,13,130000,6500,123500,"Sumatera Selatan (3 org)"
+DTW-045,"Pantai Bambarano",Donggala,Danau,25000,100,2,5,125000,6250,118750,"DI Yogyakarta (3 org)"
+DTW-096,"Tebing Likunggavali","Parigi Moutong",Alam,25000,100,2,5,125000,6250,118750,"Kalimantan Barat (4 org)"
+DTW-102,"Pantai Prajurit Posona","Parigi Moutong",Pantai,25000,100,3,5,125000,6250,118750,"Maluku Utara (2 org)"
+DTW-064,"Mesjid Tua Bungku",Morowali,Budaya,20000,100,1,6,120000,6000,114000,"Nusa Tenggara Timur (6 org)"
+DTW-233,"Taman Wisata Kapopo",Sigi,Rekreasi,20000,100,2,6,120000,6000,114000,"Nusa Tenggara Barat (3 org)"
+DTW-251,"Pantai Lokotoi Oyama","Banggai Laut",Pantai,20000,100,2,6,120000,6000,114000,"Sulawesi Selatan (3 org)"
+DTW-041,"Sanganipa Beach",Donggala,Bahari,35000,100,1,3,105000,5250,99750,"Aceh (3 org)"
+DTW-059,"Pulau Pasoso",Donggala,Bahari,35000,100,1,3,105000,5250,99750,"DKI Jakarta (3 org)"
+DTW-062,"Pulau Sombori",Morowali,Bahari,35000,100,1,3,105000,5250,99750,"DI Yogyakarta (3 org)"
+DTW-068,"Desa Wisata Bente",Morowali,Budaya,15000,100,3,7,105000,5250,99750,"Sulawesi Tenggara (3 org)"
+DTW-076,"Teluk Tomori","Morowali Utara",Pantai,15000,100,3,7,105000,5250,99750,"Kalimantan Barat (3 org)"
+DTW-114,Lamusa,Poso,Rekreasi,15000,100,4,7,105000,5250,99750,"Nusa Tenggara Barat (3 org)"
+DTW-124,"Gua Pamona",Poso,Alam,35000,100,1,3,105000,5250,99750,"Riau (3 org)"
+DTW-126,"Gua Labu 1",Poso,Alam,35000,100,1,3,105000,5250,99750,"Kalimantan Tengah (3 org)"
+DTW-040,"Pantai Kura-Kura",Donggala,Pantai,25000,100,1,4,100000,5000,95000,"DKI Jakarta (4 org)"
+DTW-047,"Pantai Kaluku",Donggala,Pantai,20000,100,2,5,100000,5000,95000,"Kalimantan Tengah (3 org)"
+DTW-057,"Golden Park Cottage",Donggala,Rekreasi,10000,100,4,10,100000,5000,95000,"Jambi (3 org)"
+DTW-122,"Posunga Kodi",Poso,Rekreasi,20000,100,3,5,100000,5000,95000,"Bali (3 org)"
+DTW-130,"Pantai Seribu Bintang",Poso,Pantai,20000,100,3,5,100000,5000,95000,"Sulawesi Tengah (3 org)"
+DTW-194,"Permandian Sandakan",Banggai,Rekreasi,25000,100,2,4,100000,5000,95000,"Papua Barat (2 org)"
+DTW-197,"Permandian Ampata",Banggai,Rekreasi,25000,100,2,4,100000,5000,95000,"DKI Jakarta (3 org)"
+DTW-202,"Pulau Dua Banggai",Banggai,Bahari,50000,100,1,2,100000,5000,95000,"Sulawesi Utara (2 org)"
+DTW-204,"Boli Cottage Cafe",Banggai,Rekreasi,20000,100,3,5,100000,5000,95000,"Banten (2 org)"
+DTW-227,"Situs Bangga",Sigi,Budaya,20000,100,3,5,100000,5000,95000,"Bengkulu (3 org)"
+DTW-272,"Pantai Pangi",Donggala,Pantai,25000,100,2,4,100000,5000,95000,"Kalimantan Tengah (2 org)"
+DTW-039,"Desa Wisata Masaingi",Donggala,Budaya,30000,100,1,3,90000,4500,85500,"Aceh (3 org)"
+DTW-048,"Danau Rano",Donggala,Danau,15000,100,3,6,90000,4500,85500,"Kalimantan Selatan (4 org)"
+DTW-106,"Makam Magau Langi Maili","Parigi Moutong",Budaya,10000,100,3,9,90000,4500,85500,"Papua Selatan (5 org)"
+DTW-138,"Situs Tadulako",Poso,Budaya,30000,100,2,3,90000,4500,85500,"Jawa Timur (2 org)"
+DTW-145,"Situs Watutau",Poso,Budaya,30000,100,1,3,90000,4500,85500,"Kalimantan Tengah (3 org)"
+DTW-206,"Situs Totonga Bola Matindok",Banggai,Budaya,30000,100,1,3,90000,4500,85500,"Papua Barat (3 org)"
+DTW-208,"Museum Negeri Sulawesi Tengah","Kota Palu",Budaya,30000,100,1,3,90000,4500,85500,"Sumatera Barat (3 org)"
+DTW-279,"Pantai Surumana",Donggala,Pantai,10000,100,3,9,90000,4500,85500,"Kalimantan Selatan (6 org)"
+DTW-167,"Rumah Adat Etnis Tolitoli",Tolitoli,Budaya,20000,100,2,4,80000,4000,76000,"Bangka Belitung (2 org)"
+DTW-256,"Desa Dungkean","Banggai Laut",Budaya,20000,100,2,4,80000,4000,76000,"Papua Barat Daya (3 org)"
+DTW-043,"Prince John Dive Resort",Donggala,Rekreasi,15000,100,3,5,75000,3750,71250,"Bengkulu (2 org)"
+DTW-207,"Niki Beach","Kota Palu",Bahari,75000,100,1,1,75000,3750,71250,"Sulawesi Tenggara (1 org)"
+DTW-212,"Taman Ria","Kota Palu",Rekreasi,15000,100,2,5,75000,3750,71250,"Bengkulu (3 org)"
+DTW-230,"Pemandian Uwelera Porame",Sigi,Alam,25000,100,2,3,75000,3750,71250,"Nusa Tenggara Barat (2 org)"
+DTW-237,Lobo,Sigi,Alam,15000,100,2,5,75000,3750,71250,"Kepulauan Riau (3 org)"
+DTW-121,Watumpogaa,Poso,Rekreasi,10000,100,3,7,70000,3500,66500,"Riau (3 org)"
+DTW-170,"Air Terjun Tolibaz","Tojo Una-Una","Air Terjun",10000,100,2,7,70000,3500,66500,"Kalimantan Tengah (5 org)"
+DTW-050,"Teluk Telenggano",Donggala,Pantai,20000,100,1,3,60000,3000,57000,"Kalimantan Barat (3 org)"
+DTW-087,"Bangunan Bersejarah Morowali Utara","Morowali Utara",Rekreasi,15000,100,2,4,60000,3000,57000,"Sulawesi Selatan (3 org)"
+DTW-108,"Makam Magau Tagunu","Parigi Moutong",Budaya,30000,100,1,2,60000,3000,57000,"Sumatera Utara (2 org)"
+DTW-119,"Kandela 2",Poso,Rekreasi,20000,100,2,3,60000,3000,57000,"DKI Jakarta (2 org)"
+DTW-142,"Situs Padang Padali",Poso,Budaya,10000,100,2,6,60000,3000,57000,"Jawa Timur (3 org)"
+DTW-165,"Pantai Lalos",Tolitoli,Pantai,20000,100,1,3,60000,3000,57000,"Papua Pegunungan (3 org)"
+DTW-171,"Pantai Tipae","Tojo Una-Una",Pantai,20000,100,1,3,60000,3000,57000,"DKI Jakarta (3 org)"
+DTW-200,"Teluk Lalong",Banggai,Pantai,20000,100,1,3,60000,3000,57000,"Sulawesi Barat (3 org)"
+DTW-228,"Camping Ground Paneki",Sigi,Alam,15000,100,4,4,60000,3000,57000,"Bengkulu (1 org)"
+DTW-232,Mantikole,Sigi,Rekreasi,20000,100,1,3,60000,3000,57000,"Kalimantan Utara (3 org)"
+DTW-247,"Air Terjun Tamunggu Indah",Sigi,"Air Terjun",15000,100,1,4,60000,3000,57000,"Riau (4 org)"
+DTW-248,"Desa Wisata Karunia Anggrek",Sigi,Budaya,20000,100,2,3,60000,3000,57000,"Bengkulu (3 org)"
+DTW-263,"Pantai Kirana",Donggala,Pantai,10000,100,1,6,60000,3000,57000,"Sulawesi Tengah (6 org)"
+DTW-278,"Pantai Parimpi Indah",Donggala,Pantai,15000,100,2,4,60000,3000,57000,"Kalimantan Barat (2 org)"
+DTW-280,"Pantai Tosale",Donggala,Pantai,20000,100,2,3,60000,3000,57000,"Sulawesi Tengah (2 org)"
+DTW-054,"Pantai Enu",Donggala,Pantai,25000,100,2,2,50000,2500,47500,"Sulawesi Tenggara (1 org)"
+DTW-080,"Batu Putih","Morowali Utara",Rekreasi,25000,100,2,2,50000,2500,47500,"Sulawesi Selatan (1 org)"
+DTW-113,Makilo,Poso,Rekreasi,10000,100,1,5,50000,2500,47500,"Aceh (5 org)"
+DTW-118,"Kandela 1",Poso,Rekreasi,10000,100,2,5,50000,2500,47500,"Papua Selatan (3 org)"
+DTW-161,"Air Terjun Sigelang",Tolitoli,"Air Terjun",25000,100,1,2,50000,2500,47500,"Bali (2 org)"
+DTW-173,"Pemandian Malatong","Tojo Una-Una",Alam,25000,100,1,2,50000,2500,47500,"DI Yogyakarta (2 org)"
+DTW-179,"Pulau Kabalutan","Tojo Una-Una",Bahari,25000,100,2,2,50000,2500,47500,"Jawa Barat (1 org)"
+DTW-226,"Pantai Taman Ria","Kota Palu",Pantai,25000,100,1,2,50000,2500,47500,"Papua Barat Daya (2 org)"
+DTW-274,"Pantai Lenju",Donggala,Pantai,25000,100,1,2,50000,2500,47500,"DI Yogyakarta (2 org)"
+DTW-281,"Pantai Majang",Donggala,Pantai,25000,100,1,2,50000,2500,47500,"DKI Jakarta (2 org)"
+DTW-035,"Pantai Batusuya",Donggala,Pantai,15000,100,2,3,45000,2250,42750,"Papua Pegunungan (2 org)"
+DTW-125,"Gua Tonoho",Poso,Alam,15000,100,1,3,45000,2250,42750,"Sulawesi Barat (3 org)"
+DTW-135,"Situs Rumah Adat Tambi",Poso,Budaya,15000,100,2,3,45000,2250,42750,"Sulawesi Selatan (2 org)"
+DTW-149,"Danau Poso",Poso,Danau,15000,100,1,3,45000,2250,42750,"Papua Barat Daya (3 org)"
+DTW-150,Watubaula,Poso,Rekreasi,15000,100,3,3,45000,2250,42750,"Jawa Barat (1 org)"
+DTW-151,"Pantai Tandolala",Poso,Pantai,15000,100,1,3,45000,2250,42750,"Sulawesi Tenggara (3 org)"
+DTW-222,"Cagar Alam Poboya","Kota Palu",Alam,15000,100,1,3,45000,2250,42750,"DKI Jakarta (3 org)"
+DTW-049,"Taman Rekreasi Umum Loly Indah",Donggala,Rekreasi,10000,100,2,4,40000,2000,38000,"Papua (3 org)"
+DTW-086,"Situs Istana Raja Mori","Morowali Utara",Budaya,20000,100,1,2,40000,2000,38000,"Riau (2 org)"
+DTW-089,"Desa Wisata Sausu Tambu","Parigi Moutong",Budaya,20000,100,1,2,40000,2000,38000,"Maluku (2 org)"
+DTW-123,"Posunga Bangke",Poso,Rekreasi,10000,100,2,4,40000,2000,38000,"Kepulauan Riau (3 org)"
+DTW-163,"Pantai Tende Sabang",Tolitoli,Pantai,10000,100,1,4,40000,2000,38000,"Sulawesi Utara (4 org)"
+DTW-180,"Pulau Malenge","Tojo Una-Una",Bahari,20000,100,1,2,40000,2000,38000,"Jambi (2 org)"
+DTW-224,"Pantai Kampung Nelayan","Kota Palu",Pantai,10000,100,2,4,40000,2000,38000,"DI Yogyakarta (2 org)"
+DTW-225,"Pantai Mamboro","Kota Palu",Pantai,20000,100,1,2,40000,2000,38000,"Papua Barat (2 org)"
+DTW-250,"Desa Wisata Mbuang-Mbuang","Banggai Laut",Budaya,20000,100,1,2,40000,2000,38000,"Jawa Barat (2 org)"
+DTW-255,"Pantai Pasir Merah Bone Mute","Banggai Laut",Pantai,20000,100,1,2,40000,2000,38000,"Sulawesi Selatan (2 org)"
+DTW-271,"Pantai Labuana",Donggala,Pantai,20000,100,1,2,40000,2000,38000,"DKI Jakarta (2 org)"
+DTW-177,"Sungai Bongka","Tojo Una-Una",Bahari,35000,100,1,1,35000,1750,33250,"DI Yogyakarta (1 org)"
+DTW-242,"Habitat Burung Maleo Sigi",Sigi,Alam,35000,100,1,1,35000,1750,33250,"Aceh (1 org)"
+DTW-055,"Tanjung Karang",Donggala,Pantai,15000,100,1,2,30000,1500,28500,"Jawa Timur (2 org)"
+DTW-082,Pengia,"Morowali Utara",Rekreasi,10000,100,1,3,30000,1500,28500,"Bengkulu (3 org)"
+DTW-085,"Kubur Raja Marunduh","Morowali Utara",Rekreasi,15000,100,1,2,30000,1500,28500,"DKI Jakarta (2 org)"
+DTW-134,"Situs Megalith Bada",Poso,Budaya,15000,100,1,2,30000,1500,28500,"DI Yogyakarta (2 org)"
+DTW-164,"Tanjung Simuntu",Tolitoli,Pantai,10000,100,2,3,30000,1500,28500,"Kalimantan Timur (2 org)"
+DTW-219,"Jazz Hotel and Recreation Zone","Kota Palu",Rekreasi,10000,100,2,3,30000,1500,28500,"Maluku (2 org)"
+DTW-220,"Pantai Talise","Kota Palu",Pantai,10000,100,1,3,30000,1500,28500,"Sulawesi Tengah (3 org)"
+DTW-236,"Desa Toro",Sigi,Budaya,15000,100,1,2,30000,1500,28500,"Jawa Barat (2 org)"
+DTW-240,Gampiri,Sigi,Rekreasi,15000,100,1,2,30000,1500,28500,"Papua Selatan (2 org)"
+DTW-269,"Pantai Baturoko",Donggala,Pantai,15000,100,1,2,30000,1500,28500,"Sulawesi Utara (2 org)"
+DTW-275,"Pantai Tupa",Donggala,Pantai,10000,100,2,3,30000,1500,28500,"Nusa Tenggara Timur (2 org)"
+DTW-044,"Danau Talaga",Donggala,Danau,25000,100,1,1,25000,1250,23750,"Nusa Tenggara Timur (1 org)"
+DTW-077,"Pulau Rumbia","Morowali Utara",Bahari,25000,100,1,1,25000,1250,23750,"Kepulauan Riau (1 org)"
+DTW-079,"Tebing Toppohulu","Morowali Utara",Alam,25000,100,1,1,25000,1250,23750,"Sulawesi Selatan (1 org)"
+DTW-090,"Pelawa Kayu Bura","Parigi Moutong",Rekreasi,25000,100,1,1,25000,1250,23750,"Kalimantan Tengah (1 org)"
+DTW-116,"Wawondoda 1",Poso,Rekreasi,25000,100,1,1,25000,1250,23750,"Sumatera Barat (1 org)"
+DTW-127,"Gua Labu 2",Poso,Alam,25000,100,1,1,25000,1250,23750,"Jawa Timur (1 org)"
+DTW-152,"Siuri Cottage",Poso,Rekreasi,25000,100,1,1,25000,1250,23750,"Jawa Barat (1 org)"
+DTW-267,"Pantai Lera",Donggala,Pantai,25000,100,1,1,25000,1250,23750,"Gorontalo (1 org)"
+DTW-277,"Pantai Sivalenta",Donggala,Pantai,25000,100,1,1,25000,1250,23750,"Sumatera Barat (1 org)"
+DTW-104,"Makam Raja Torikota","Parigi Moutong",Budaya,10000,100,1,2,20000,1000,19000,"DKI Jakarta (2 org)"
+DTW-117,"Wawondoda 2",Poso,Rekreasi,10000,100,1,2,20000,1000,19000,"Jawa Barat (2 org)"
+DTW-147,"Situs Mungku Padampaa",Poso,Budaya,20000,100,1,1,20000,1000,19000,"Jawa Barat (1 org)"
+DTW-166,"Pantai Bajugan",Tolitoli,Pantai,20000,100,1,1,20000,1000,19000,"Sulawesi Barat (1 org)"
+DTW-209,"Souraja / Banua Oge","Kota Palu",Budaya,20000,100,1,1,20000,1000,19000,"Maluku Utara (1 org)"
+DTW-234,"Air Terjun Wera",Sigi,"Air Terjun",20000,100,1,1,20000,1000,19000,"Papua Barat Daya (1 org)"
+DTW-238,"Air Terjun Pawelua",Sigi,"Air Terjun",20000,100,1,1,20000,1000,19000,"Sulawesi Utara (1 org)"
+DTW-265,"Pantai Khayalan (Hayalan)",Donggala,Pantai,10000,100,1,2,20000,1000,19000,"Kalimantan Tengah (2 org)"
+DTW-095,"Air Terjun Likunggavali","Parigi Moutong","Air Terjun",15000,100,1,1,15000,750,14250,"Kalimantan Timur (1 org)"
+DTW-112,Ngoyontava,Poso,Rekreasi,15000,100,1,1,15000,750,14250,"Gorontalo (1 org)"
+DTW-155,"Goa Tangkaboba",Poso,Alam,15000,100,1,1,15000,750,14250,"DKI Jakarta (1 org)"
+DTW-188,"Desa Wisata Longkonga Barat",Banggai,Budaya,15000,100,1,1,15000,750,14250,"Papua (1 org)"
+DTW-266,"Pantai Vatinovo",Donggala,Pantai,15000,100,1,1,15000,750,14250,"Banten (1 org)"
+DTW-283,"Pantai Taring",Donggala,Pantai,15000,100,1,1,15000,750,14250,"Kalimantan Utara (1 org)"
+DTW-111,"Tando Bancea",Poso,Rekreasi,10000,100,1,1,10000,500,9500,"Lampung (1 org)"
+DTW-185,"Tanjung Keramat","Tojo Una-Una",Pantai,10000,100,1,1,10000,500,9500,"Sumatera Selatan (1 org)"
+DTW-191,"Permandian Salodik",Banggai,Rekreasi,10000,100,1,1,10000,500,9500,"Kalimantan Timur (1 org)"
+DTW-270,"Pantai Lembasada",Donggala,Pantai,10000,100,1,1,10000,500,9500,"Bali (1 org)"
+DTW-032,"Pulau Raja",Buol,Bahari,25000,100,0,0,0,0,0,-
+DTW-037,"Desa Wisata Boneoge",Donggala,Budaya,30000,100,0,0,0,0,0,-
+DTW-042,"Pusat Laut Towale",Donggala,Bahari,35000,100,0,0,0,0,0,-
+DTW-046,"Hutan Mangrove Kabonga",Donggala,Bahari,75000,100,0,0,0,0,0,-
+DTW-051,Pusentasi,Donggala,Rekreasi,15000,100,0,0,0,0,0,-
+DTW-052,"Pantai Boneoge",Donggala,Pantai,15000,100,0,0,0,0,0,-
+DTW-053,"Toravega Cottage",Donggala,Rekreasi,25000,100,0,0,0,0,0,-
+DTW-056,"Harmony Cottage",Donggala,Rekreasi,20000,100,0,0,0,0,0,-
+DTW-058,"Camping Ground Donggala",Donggala,Alam,20000,100,0,0,0,0,0,-
+DTW-065,"Istana Bungku",Morowali,Budaya,15000,100,0,0,0,0,0,-
+DTW-066,"Rumah Controleur / Pengawas",Morowali,Rekreasi,25000,100,0,0,0,0,0,-
+DTW-069,"Desa Wisata Mbokita",Morowali,Budaya,20000,100,0,0,0,0,0,-
+DTW-070,"Pemancingan Putri Malu",Morowali,Rekreasi,25000,100,0,0,0,0,0,-
+DTW-071,"Air Terjun Mempueno",Morowali,"Air Terjun",15000,100,0,0,0,0,0,-
+DTW-072,"Sumber Air Panas One Pute",Morowali,Alam,20000,100,0,0,0,0,0,-
+DTW-073,"Taman Laut Kaleroang",Morowali,Bahari,25000,100,0,0,0,0,0,-
+DTW-074,"Desa Wisata Ungkea","Morowali Utara",Budaya,10000,100,0,0,0,0,0,-
+DTW-075,"Desa Wisata Korolaki","Morowali Utara",Budaya,15000,100,0,0,0,0,0,-
+DTW-078,"Batu Payung","Morowali Utara",Rekreasi,10000,100,0,0,0,0,0,-
+DTW-083,"Benteng Fafontofure","Morowali Utara",Budaya,20000,100,0,0,0,0,0,-
+DTW-088,"Desa Wisata Karosendaya","Parigi Moutong",Budaya,10000,100,0,0,0,0,0,-
+DTW-091,"Pulau Kelelawar","Parigi Moutong",Bahari,20000,100,0,0,0,0,0,-
+DTW-092,"Tanjung Makakata","Parigi Moutong",Pantai,25000,100,0,0,0,0,0,-
+DTW-094,"Rumah Klerek","Parigi Moutong",Rekreasi,20000,100,0,0,0,0,0,-
+DTW-098,"Pantai Indah Bomba Kaili","Parigi Moutong",Pantai,25000,100,0,0,0,0,0,-
+DTW-101,"Pantai Junayasa","Parigi Moutong",Pantai,15000,100,0,0,0,0,0,-
+DTW-103,"Situs Tanalanto","Parigi Moutong",Budaya,20000,100,0,0,0,0,0,-
+DTW-105,"Makam Raja Maruf (Magau Janggo)","Parigi Moutong",Budaya,10000,100,0,0,0,0,0,-
+DTW-107,"Makam Magau Nguni Pasolemba","Parigi Moutong",Budaya,20000,100,0,0,0,0,0,-
+DTW-109,"Pantai Tumpapa","Parigi Moutong",Pantai,10000,100,0,0,0,0,0,-
+DTW-115,Tangkadao,Poso,Rekreasi,15000,100,0,0,0,0,0,-
+DTW-120,Tangkaboba,Poso,Rekreasi,15000,100,0,0,0,0,0,-
+DTW-128,"Air Terjun Kolori",Poso,"Air Terjun",20000,100,0,0,0,0,0,-
+DTW-129,"Taman Nasional Lore Lindu (wilayah Poso)",Poso,Alam,35000,100,0,0,0,0,0,-
+DTW-131,"Pantai Tamongajo",Poso,Pantai,10000,100,0,0,0,0,0,-
+DTW-132,"Situs Megalith Lembah Napu",Poso,Budaya,15000,100,0,0,0,0,0,-
+DTW-133,"Situs Megalith Besoa",Poso,Budaya,30000,100,0,0,0,0,0,-
+DTW-136,"Situs Suso",Poso,Budaya,30000,100,0,0,0,0,0,-
+DTW-139,"Situs Megalit Pokekea",Poso,Budaya,10000,100,0,0,0,0,0,-
+DTW-144,"Situs Watulumu",Poso,Budaya,10000,100,0,0,0,0,0,-
+DTW-148,"Situs Watunongko",Poso,Budaya,20000,100,0,0,0,0,0,-
+DTW-153,"Taman Anggrek Bancea",Poso,Rekreasi,20000,100,0,0,0,0,0,-
+DTW-154,Padamariri,Poso,Rekreasi,15000,100,0,0,0,0,0,-
+DTW-156,"Gua Pompaile",Tolitoli,Alam,15000,100,0,0,0,0,0,-
+DTW-157,"Air Terjun Kolasi",Tolitoli,"Air Terjun",10000,100,0,0,0,0,0,-
+DTW-158,"Air Panas Tanigi",Tolitoli,Alam,25000,100,0,0,0,0,0,-
+DTW-159,"Bendungan Kolondom",Tolitoli,Rekreasi,10000,100,0,0,0,0,0,-
+DTW-162,"Pulau Lutungan",Tolitoli,Bahari,25000,100,0,0,0,0,0,-
+DTW-169,"Desa Wisata Labuan Belanda","Tojo Una-Una",Budaya,30000,100,0,0,0,0,0,-
+DTW-172,"Pantai Pasir Putih Matako","Tojo Una-Una",Pantai,25000,100,0,0,0,0,0,-
+DTW-174,"Air Panas Marowo","Tojo Una-Una",Alam,35000,100,0,0,0,0,0,-
+DTW-176,"Tanjung Api","Tojo Una-Una",Pantai,15000,100,0,0,0,0,0,-
+DTW-181,"Jembatan Bakau","Tojo Una-Una",Rekreasi,15000,100,0,0,0,0,0,-
+DTW-182,"Pulau Bolilanga","Tojo Una-Una",Bahari,50000,100,0,0,0,0,0,-
+DTW-187,"Desa Wisata Agromulyo",Banggai,Budaya,20000,100,0,0,0,0,0,-
+DTW-189,"Desa Wisata Jaya Bhakti",Banggai,Budaya,30000,100,0,0,0,0,0,-
+DTW-192,"Danau Makapa",Banggai,Danau,20000,100,0,0,0,0,0,-
+DTW-196,"Air Terjun Nambo",Banggai,"Air Terjun",15000,100,0,0,0,0,0,-
+DTW-198,"Gua Wira",Banggai,Alam,15000,100,0,0,0,0,0,-
+DTW-199,"Permandian Kilo Lima",Banggai,Rekreasi,15000,100,0,0,0,0,0,-
+DTW-201,"Pantai Pandaan Wangi",Banggai,Pantai,25000,100,0,0,0,0,0,-
+DTW-205,"Gereja Tua Simpangan",Banggai,Budaya,15000,100,0,0,0,0,0,-
+DTW-210,"Kolam Renang Milenium","Kota Palu",Rekreasi,10000,100,0,0,0,0,0,-
+DTW-211,"Lokasi MTQ Jabal Nur","Kota Palu",Rekreasi,25000,100,0,0,0,0,0,-
+DTW-213,"Dayo Mpoluku","Kota Palu",Rekreasi,20000,100,0,0,0,0,0,-
+DTW-214,"Teluk Palu","Kota Palu",Pantai,25000,100,0,0,0,0,0,-
+DTW-215,"Makam Dato Karama","Kota Palu",Budaya,10000,100,0,0,0,0,0,-
+DTW-216,"Makam Pue Njidi","Kota Palu",Budaya,15000,100,0,0,0,0,0,-
+DTW-217,"Kolam Renang Graha Tirta","Kota Palu",Rekreasi,15000,100,0,0,0,0,0,-
+DTW-218,"Pantai Taipa","Kota Palu",Pantai,25000,100,0,0,0,0,0,-
+DTW-221,"Bumi Roviga","Kota Palu",Rekreasi,10000,100,0,0,0,0,0,-
+DTW-229,"Paralayang Desa Wayu / Matantimali",Sigi,Budaya,30000,100,0,0,0,0,0,-
+DTW-231,"Porame Paradise",Sigi,Rekreasi,25000,100,0,0,0,0,0,-
+DTW-235,"Desa Dombu",Sigi,Budaya,20000,100,0,0,0,0,0,-
+DTW-239,"Air Panas Bora",Sigi,Alam,20000,100,0,0,0,0,0,-
+DTW-241,"Kulit Kayu",Sigi,Rekreasi,20000,100,0,0,0,0,0,-
+DTW-243,"Desa Pakuli",Sigi,Budaya,15000,100,0,0,0,0,0,-
+DTW-244,"Danau Lindu",Sigi,Danau,15000,100,0,0,0,0,0,-
+DTW-246,"Lembah Pipikoro",Sigi,Alam,25000,100,0,0,0,0,0,-
+DTW-249,"Desa Wisata Bone Baru","Banggai Laut",Budaya,20000,100,0,0,0,0,0,-
+DTW-252,"Paisu Matube","Banggai Laut",Rekreasi,15000,100,0,0,0,0,0,-
+DTW-253,"Pantai Lalong","Banggai Laut",Pantai,10000,100,0,0,0,0,0,-
+DTW-254,"Desa Lantimbung","Banggai Laut",Budaya,15000,100,0,0,0,0,0,-
+DTW-264,"Pantai Kulolu",Donggala,Pantai,10000,100,0,0,0,0,0,-
+DTW-268,"Pantai Karampuana",Donggala,Pantai,20000,100,0,0,0,0,0,-
+DTW-273,"Pantai Bambahano",Donggala,Pantai,15000,100,0,0,0,0,0,-
+DTW-282,"Pantai Seget dan Lende Tovea",Donggala,Pantai,10000,100,0,0,0,0,0,-
+DTW-285,"Pantai Salumbone",Donggala,Pantai,20000,100,0,0,0,0,0,-
